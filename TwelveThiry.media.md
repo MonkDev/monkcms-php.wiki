@@ -6,7 +6,6 @@
 Design and develop custom media plans landing page
 
 1. Replaces https://twelvethirty.media/custom-media/
-
 1. Configure subscription products:
 
     1. Set up 3 subscription products in WooCommerce and build a pricing table to display them:
@@ -78,10 +77,10 @@ The page includes these sections
 
 1. The default navigation bar
 2. The default header image
-3. Subscription product section
-4. Retainer product section
-5. `Get a quote` section
-6. `Samples of work` section
+3. Subscription product section (6 hours)
+4. Retainer product section (6 hours)
+5. `Get a quote` section (2 hours)
+6. `Samples of work` section (6 hours)
 7. The default footer
 
 ### a. Subscription products section:
@@ -89,7 +88,7 @@ The page includes these sections
 + Create 3 subscription products whose types are `Simple Subscription` (more details on https://usersinsights.com/woocommerce-recurring-payments/). Add recurring options to bill customers every month for each product.
 + Create these tags or categories: `Design Only`, `Video Only` and `Design + Video` and attach to the products above
 + Create a section and loop for 3 products based on the attached tags or categories
-+ Render the subscription products as a pricing table section with 3 `subscribe` buttons. The subscription process is handled by Strip plugin.
++ Render the subscription products as a pricing table section with 3 `subscribe` buttons. The subscription process is handled by the Stripe plugin.
 + Once a customer subscribes to a subscription product, it creates an order.
 
 ### b. Retainer product section
@@ -110,10 +109,10 @@ Design a section to display some samples of work. Ref: https://twelvethirty.medi
 
 ## B. Basic Custom Media Customer Dashboard
 
-+ Add a navigation item called “Custom Media” on http://twelvethirty.media/account/. Remember to copy template files from Woocommerce to theme location instead of modifying directly on wocommerce templates.
-+ Create a Gravity form to request the specs/information needed based on type of media
-+ If a customer has an order of Design/Video/Design+Video subscription product, create a section to display what is included in their package. The package info comes from product description or other similar field.
-+ If a customer has an order of retainer product, create a section to display retainer information. The retainer info comes from product description field or other similar field.
++ Add a navigation item called “Custom Media” on http://twelvethirty.media/account/. Remember to copy template files from Woocommerce to theme location instead of modifying directly on Woocommerce templates. (1hour)
++ Create a Gravity form to request the specs/information needed based on type of media and handle response. (1hour)
++ If a customer has an order of Design/Video/Design+Video subscription product, create a section to display what is included in their package. The package info comes from product description or other similar field. (2 hours)
++ If a customer has an order of retainer product, create a section to display retainer information. The retainer info comes from product description field or other similar field. (2 hours)
 
 ### C. Homepage tweaks
 
@@ -124,4 +123,5 @@ Design a section to display some samples of work. Ref: https://twelvethirty.medi
 
 + How many `Samples of work` to be displayed on a page section?
 + Could you please provide a visual design related to 2 pages: `Custom media plans landing page` and `Basic Custom Media Customer Dashboard` ?
-+ 
+
+
