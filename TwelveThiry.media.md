@@ -116,12 +116,34 @@ Design a section to display some samples of work. Ref: https://twelvethirty.medi
 
 ### C. Homepage tweaks
 
-+ sth here
-+ sth here
++ Create 5 new components for Page Builder. It's a custom code. We need to have some times to read the source code and its DB before giving you our quote.
 
 # IV. Questions
 
 + How many `Samples of work` to be displayed on a page section?
-+ Could you please provide a visual design related to 2 pages: `Custom media plans landing page` and `Basic Custom Media Customer Dashboard` ?
++ Could you please provide visual designs related to 2 pages: `Custom media plans landing page` and `Basic Custom Media Customer Dashboard` ?
++ Could you please give visual designs related to 5 sections on the homepage ?
+
+# V. QUOTE SO FAR
+
+## A. Custom media plans landing page
+
+1. Subscription product section : 6 hours
+2. Retainer product section : 6 hours
+3. `Get a quote` section : 2 hours
+4. `Samples of work` section : 6 hours
+
+## B. Basic Custom Media Customer Dashboard
+
+1. Navigation form : 1 hour
+2. Request specs/info : 1 hour
+3. Sub product section : 2 hours
+4. Retainer product section: 2 hours
+
+
+## C. Homepage tweaks
+
+On hold.
+
 
 
