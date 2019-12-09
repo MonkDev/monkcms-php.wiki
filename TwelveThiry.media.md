@@ -116,7 +116,11 @@ Design a section to display some samples of work. Ref: https://twelvethirty.medi
 
 ### C. Homepage tweaks
 
-+ Create 5 new components for Page Builder. It's a custom code. We need to have some times to read the source code and its DB before giving you our quote.
++ Create 5 new components(or sections) for Page Builder. It's a custom code. We need to have some times to read the source code and its DB before giving you our quote.
++ Each section has 2 parts: 
+
+     * Building UI for admin on the dashboard for configuration
+     * Build frontend UI
 
 # IV. Questions
 
